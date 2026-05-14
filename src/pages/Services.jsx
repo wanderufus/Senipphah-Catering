@@ -2,21 +2,18 @@ import { useParams, useNavigate  } from "react-router-dom";
 import serviceData from "../data/service.json";
 import { useState } from "react";
 
-<<<<<<< HEAD
-const Service = ({setCart}) => {
-  const { serviceName } = useParams();
-  const service = serviceData[serviceName];
-  const [selectedItem, setSelectedItem] = useState(null);
-  const [quantity, setQuantity] = useState(1);
-=======
-
+// const Service = ({setCart}) => {
+//   const { serviceName } = useParams();
+//   const service = serviceData[serviceName];
+//   const [selectedItem, setSelectedItem] = useState(null);
+//   const [quantity, setQuantity] = useState(1);
+// };
 const Service = ({setCart}) => {
 const { serviceName } = useParams();
 const service = serviceData[serviceName];
 const [selectedItem, setSelectedItem] = useState(null);
 const [quantity, setQuantity] = useState(1);
 const navigate = useNavigate();
->>>>>>> 658a09c8657e8183f04f8da10234787c9156913f
 
    
   
@@ -72,19 +69,19 @@ console.log("handleOrder")
      }
 
   if (!service) {
-    return <h1 className="p-10">Service not found</h1>;
+    return <h1 className="p-10 ">Service not found</h1>;
   }
 
   return (
     <div className="p-10">
-      <h1 className="text-4xl font-bold text-[(--color-primary)]">
+      <h1 className="text-4xl font-bold text-(--color-primary)">
         {service.title}
       </h1>
 
       <img
         src={service.image}
         alt={service.title}
-        className="mt-6 w-full max-w-2xl rounded-lg"
+        className="mt-6 w-full max-w-2xl rounded-lg mx-auto"
       />
 
       <p className="mt-4 text-gray-600 text-lg">
@@ -102,7 +99,7 @@ console.log("handleOrder")
            
       {service.varieties && (
         <div className="mt-10">
-          <h2 className="text-2xl font-bold text-[(--color-primary)]">
+          <h2 className="text-2xl font-bold text-(--color-primary)">
             Available Options
           </h2>
 
@@ -133,15 +130,15 @@ console.log("handleOrder")
       </h3>
 
       {/* PRICE */}
-      <p className="mt-2 text-lg font-bold text-gray-900">
+      {/* <p className="mt-2 text-lg font-bold text-gray-900">
         {new Intl.NumberFormat("en-NG", {
           style: "currency",
           currency: "NGN",
         }).format(item.price)}
-      </p>
+      </p> */}
       
       {/* BUTTON */}
-      <button
+      {/* <button
         onClick={(e) => {
           e.stopPropagation();
           setSelectedItem(item);
@@ -149,7 +146,7 @@ console.log("handleOrder")
         className="mt-auto bg-(--color-primary) hover:bg-(--color-accent) text-sm py-2 rounded-md font-semibold text-white cursor-pointer"
       >
         View Details
-      </button>
+      </button> */}
     </div>
   ))}
 </div>
@@ -198,34 +195,34 @@ console.log("handleOrder")
                     }).format(selectedItem.price)}</p>
                   </div>
                 )}
-                  <div className="mt-4 text-center">
+                  {/* <div className="mt-4 text-center">
                     <p className="font-semibold">Total</p>
                       <p className="text-2xl font-bold text-(--color-primary)">₦{totalPrice}</p>
-                  </div>
+                  </div> */}
                 <div className="flex items-center justify-center gap-4 mt-3">
-                  <button
+                  {/* <button
                     onClick={() => setQuantity(quantity - 1)}
                     disabled={quantity <= 1}
                     className="px-3 py-1 bg-gray-200 rounded"
                   >
                     -
-                  </button>
+                  </button> */}
 
-                <span>{quantity}</span>
+                {/* <span>{quantity}</span>
 
                 <button
                   onClick={() => setQuantity(quantity + 1)}
                   className="px-3 py-1 bg-gray-200 rounded"
                 >
                   +
-                </button>
+                </button> */}
               </div>
 
-              <button
+              {/* <button
   onClick={handleAddToCart}
   className="w-full mt-4 py-3 rounded-lg text-white font-semibold cursor-pointer" style={{ backgroundColor: "var(--color-secondary)" }}>
   Add to Cart
-</button>
+</button> */}
               </div>
             </div>
           )}
@@ -233,11 +230,11 @@ console.log("handleOrder")
       )}
 
       {/* Main Order Now button (kept at the bottom) */}
-      <button 
+      {/* <button 
       onClick={handleOrder}
       className="mt-10 px-6 py-3  text-white rounded-lg font-semibold cursor-pointer"  style={{ backgroundColor: "var(--color-secondary)" }}>
         Order Now
-      </button>
+      </button> */}
       
     </div>
   );

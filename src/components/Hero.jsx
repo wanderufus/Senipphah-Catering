@@ -10,6 +10,10 @@ const Hero = () => {
 
     window.addEventListener("resize", handleResize);
 
+    const bookServiceBtn = () => {
+      navigate("/services");
+    }
+
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
@@ -33,7 +37,8 @@ const Hero = () => {
          Premium catering for all your events
       </p>
 
-      <button className="mt-6 px-6 py-3 bg-(--color-secondary) text-white rounded-lg hover:bg-(--color-accent) transition duration-300 font-bold">
+      <button 
+        className="mt-6 px-6 py-3 bg-(--color-secondary) text-white rounded-lg hover:bg-(--color-accent) cursor-pointer transition duration-300 font-bold">
         Book a Service
       </button>
       </div>
