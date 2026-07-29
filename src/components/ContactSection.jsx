@@ -1,6 +1,6 @@
 const ContactSection = () => {
   return (
-    <section className="py-24 px-6 bg-gray-50">
+    <section className="py-24 px-6 bg-(--color-accent)">
 
       <div className="max-w-6xl mx-auto">
 
@@ -11,7 +11,7 @@ const ContactSection = () => {
 
           <h2 className="mt-4 text-4xl md:text-5xl font-bold leading-tight">
             Let’s Cater Your Next
-            <span className="text-(--color-secondary)"> Special Event</span>
+            <span className="text-(--color-primary)"> Special Event</span>
           </h2>
 
           <p className="mt-6 text-gray-600 max-w-2xl mx-auto text-lg">
